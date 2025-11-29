@@ -1,0 +1,40 @@
+{
+    "data": {
+        "children": [
+            {
+                "data": {
+                    "title": "OpenAI announces GPT-5 with breakthrough features",
+                    "url": "https://openai.com/blog/gpt-5",
+                    "score": 5000,
+                    "num_comments": 250,
+                    "created_utc": 1705312800,
+                    "subreddit": "MachineLearning",
+                    "selftext": "OpenAI has just announced GPT-5 with major improvements in reasoning capabilities."
+                }
+            },
+            {
+                "data": {
+                    "title": "Anthropic releases Claude 3 AI assistant",
+                    "url": "https://anthropic.com/news/claude-3",
+                    "score": 3500,
+                    "num_comments": 180,
+                    "created_utc": 1705226400,
+                    "subreddit": "artificial",
+                    "selftext": "Anthropic unveils Claude 3 with enhanced safety features."
+                }
+            },
+            {
+                "data": {
+                    "title": "Google DeepMind achieves new AI milestone",
+                    "url": "https://deepmind.google/news/milestone",
+                    "score": 2800,
+                    "num_comments": 120,
+                    "created_utc": 1705140000,
+                    "subreddit": "singularity",
+                    "selftext": "DeepMind announces breakthrough in artificial intelligence research."
+                }
+            }
+        ]
+    }
+}
+
